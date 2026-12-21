@@ -1,0 +1,63 @@
+class Character
+{
+    public string char_name ="";
+
+    public virtual void attack()
+    {
+        Console.WriteLine("basic attack");
+    }
+
+}
+interface Ifly
+{
+     void  Canfly();
+   
+}
+
+
+class Warrior : Character , Ifly
+{
+    public override void attack()
+    {
+        Console.WriteLine("shadow clone jutsu");
+    }
+
+    public void Canfly()
+    {
+        Console.WriteLine( $"{char_name} can fly");
+    }
+}
+
+class Mage : Character ,Ifly
+{
+    public override void attack()
+    {
+        Console.WriteLine("amatersau");
+    }
+
+    public void Canfly()
+    {
+        Console.WriteLine($"{char_name} can fly");
+    }
+}
+
+
+
+class Super
+{
+    static void Main() { 
+Mage m1 = new();
+        Warrior w1 = new();
+
+        m1.char_name = "Sasuke";
+        w1.char_name = "Naruto";
+
+        Console.WriteLine(m1.char_name);
+        m1.attack();
+        m1.Canfly();
+
+        Console.WriteLine(w1.char_name);
+        w1.attack();
+        w1.Canfly();
+    }
+}
