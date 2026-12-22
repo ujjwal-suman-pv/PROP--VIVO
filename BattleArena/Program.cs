@@ -1,0 +1,27 @@
+﻿//Character hero1 = new Character();
+//hero1.Name = "UJJWAL";
+
+
+//Character hero2 = new Character();
+//hero2.Name = "UJJWAL2";
+
+
+//Console.WriteLine($"{hero1.Name} - HP : {hero1.Health}");
+//Console.WriteLine($"{hero2.Name} - HP : {hero2.Health}");
+
+//Character hero3 = new Character("arjun");
+////Console.WriteLine($"{hero3.Name} - HP : {hero3.Health}");
+
+
+//hero3.TakeDamage(20);
+//hero3.Health(999);
+//Console.WriteLine(hero3.Health);
+
+
+
+
+
+Warrior w = new("Thor");
+Mage m = new("merlin");
+w.HeavySlash();
+m.CasteFireball();
