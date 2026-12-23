@@ -54,3 +54,15 @@ foreach (Character c in squad)
     c.TakeDamage(25);
     Console.WriteLine($"hp left :{c.Health}");
 }
+
+//Let's break it down:
+
+//if – Checks a condition.
+
+//c – Current character.
+
+//is – Checks whether an object is compatible with a particular type.
+
+//IFlyable – Interface.
+
+//flyer – New variable that stores the current object if it implements IFlyable.
