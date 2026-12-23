@@ -1,10 +1,23 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace BattleArena
+﻿class Dragon : Character, Iflyable
 {
-    internal class Dragon
+
+    public Dragon(String name) : base(name) { }
+
+    public override void Attack()
     {
+        Console.WriteLine($"{Name} breathes  Fire ");
+
+
     }
+
+    public void Fly()
+    {
+        Console.WriteLine($"{Name} takes flight");
+
+    }
+
+
 }
+
+
+

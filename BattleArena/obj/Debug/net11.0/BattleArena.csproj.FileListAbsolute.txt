@@ -14,3 +14,4 @@ D:\pv\BattleArena\obj\Debug\net11.0\BattleArena.pdb
 D:\pv\BattleArena\obj\Debug\net11.0\BattleArena.genruntimeconfig.cache
 D:\pv\BattleArena\obj\Debug\net11.0\ref\BattleArena.dll
 D:\pv\BattleArena\obj\Debug\net11.0\BattleAr.1DC8F48C.Up2Date
+D:\pv\BattleArena\obj\Debug\net11.0\BattleArena.sourcelink.json

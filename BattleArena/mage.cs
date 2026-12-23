@@ -8,5 +8,10 @@ class Warrior : Character
     public void HeavySlash() =>
         Console.WriteLine($"{Name} uses heavy slash");
 
+    public override void Attack()
+    {
+        Console.WriteLine($"{Name} swings sword");
+    }
+
 }
 

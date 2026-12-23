@@ -9,7 +9,7 @@
 
 
 
-    public int Health { get; public set; } = 100;
+    public int Health { get;  set; } = 100;
 
     public void TakeDamage(int damage)
     {
@@ -18,6 +18,14 @@
             return;
         }
         Health -= damage;
+    }
+
+
+    public virtual void Attack() =>
+        Console.WriteLine($"{Name} attacks");
+    public void Attack(int power)
+    {
+        Console.WriteLine($"{Name} deals {power} dmg");
     }
 
 }

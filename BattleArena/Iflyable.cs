@@ -1,10 +1,3 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿interface Iflyable { void Fly(); }
 
-namespace BattleArena
-{
-    internal class Iflyable
-    {
-    }
-}
+
