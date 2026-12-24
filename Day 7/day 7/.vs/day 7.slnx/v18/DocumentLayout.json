@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "C:\\prop vivo\\PROP--VIVO\\Day 7\\day 7\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{770C3DCD-DCEC-476E-9563-E316A963F070}|day 7\\day 7.csproj|c:\\prop vivo\\prop--vivo\\day 7\\day 7\\day 7\\correctlinq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{770C3DCD-DCEC-476E-9563-E316A963F070}|day 7\\day 7.csproj|solutionrelative:day 7\\correctlinq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AF44A7D8-BE44-F357-709B-5B2CA149646D}|day 7\\day 7.csproj|c:\\prop vivo\\prop--vivo\\day 7\\day 7\\day 7\\correctlinq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF44A7D8-BE44-F357-709B-5B2CA149646D}|day 7\\day 7.csproj|solutionrelative:day 7\\correctlinq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{770C3DCD-DCEC-476E-9563-E316A963F070}|day 7\\day 7.csproj|c:\\prop vivo\\prop--vivo\\day 7\\day 7\\day 7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{770C3DCD-DCEC-476E-9563-E316A963F070}|day 7\\day 7.csproj|solutionrelative:day 7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AF44A7D8-BE44-F357-709B-5B2CA149646D}|day 7\\day 7.csproj|c:\\prop vivo\\prop--vivo\\day 7\\day 7\\day 7\\linqtodb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF44A7D8-BE44-F357-709B-5B2CA149646D}|day 7\\day 7.csproj|solutionrelative:day 7\\linqtodb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF44A7D8-BE44-F357-709B-5B2CA149646D}|day 7\\day 7.csproj|c:\\prop vivo\\prop--vivo\\day 7\\day 7\\day 7\\linqtoxml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF44A7D8-BE44-F357-709B-5B2CA149646D}|day 7\\day 7.csproj|solutionrelative:day 7\\linqtoxml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF44A7D8-BE44-F357-709B-5B2CA149646D}|day 7\\day 7.csproj|c:\\prop vivo\\prop--vivo\\day 7\\day 7\\day 7\\linqtojson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF44A7D8-BE44-F357-709B-5B2CA149646D}|day 7\\day 7.csproj|solutionrelative:day 7\\linqtojson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF44A7D8-BE44-F357-709B-5B2CA149646D}|day 7\\day 7.csproj|c:\\prop vivo\\prop--vivo\\day 7\\day 7\\day 7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF44A7D8-BE44-F357-709B-5B2CA149646D}|day 7\\day 7.csproj|solutionrelative:day 7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,8 +30,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "linqtodb.cs",
+              "DocumentMoniker": "C:\\prop vivo\\PROP--VIVO\\Day 7\\day 7\\day 7\\linqtodb.cs",
+              "RelativeDocumentMoniker": "day 7\\linqtodb.cs",
+              "ToolTip": "C:\\prop vivo\\PROP--VIVO\\Day 7\\day 7\\day 7\\linqtodb.cs",
+              "RelativeToolTip": "day 7\\linqtodb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T13:54:29.286Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "linqtoxml.cs",
+              "DocumentMoniker": "C:\\prop vivo\\PROP--VIVO\\Day 7\\day 7\\day 7\\linqtoxml.cs",
+              "RelativeDocumentMoniker": "day 7\\linqtoxml.cs",
+              "ToolTip": "C:\\prop vivo\\PROP--VIVO\\Day 7\\day 7\\day 7\\linqtoxml.cs",
+              "RelativeToolTip": "day 7\\linqtoxml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T13:50:54.848Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "linqtojson.cs",
+              "DocumentMoniker": "C:\\prop vivo\\PROP--VIVO\\Day 7\\day 7\\day 7\\linqtojson.cs",
+              "RelativeDocumentMoniker": "day 7\\linqtojson.cs",
+              "ToolTip": "C:\\prop vivo\\PROP--VIVO\\Day 7\\day 7\\day 7\\linqtojson.cs",
+              "RelativeToolTip": "day 7\\linqtojson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T13:43:50.235Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -36,13 +90,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\prop vivo\\PROP--VIVO\\Day 7\\day 7\\day 7\\Program.cs",
               "RelativeDocumentMoniker": "day 7\\Program.cs",
               "ToolTip": "C:\\prop vivo\\PROP--VIVO\\Day 7\\day 7\\day 7\\Program.cs",
               "RelativeToolTip": "day 7\\Program.cs",
-              "ViewState": "AgIAAGgAAAAAAAAAAAAAAG0AAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAAAJoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-24T09:20:52.218Z",
               "EditorCaption": "",
