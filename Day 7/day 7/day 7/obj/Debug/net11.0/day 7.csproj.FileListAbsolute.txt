@@ -1,0 +1,17 @@
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\bin\Debug\net11.0\day 7.exe
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\bin\Debug\net11.0\day 7.deps.json
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\bin\Debug\net11.0\day 7.runtimeconfig.json
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\bin\Debug\net11.0\day 7.runtimeconfig.dev.json
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\bin\Debug\net11.0\day 7.dll
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\bin\Debug\net11.0\day 7.pdb
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\obj\Debug\net11.0\day 7.GeneratedMSBuildEditorConfig.editorconfig
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\obj\Debug\net11.0\day 7.AssemblyInfoInputs.cache
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\obj\Debug\net11.0\day 7.AssemblyInfo.cs
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\obj\Debug\net11.0\day 7.csproj.CoreCompileInputs.cache
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\obj\Debug\net11.0\day 7.sourcelink.json
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\obj\Debug\net11.0\day 7.dll
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\obj\Debug\net11.0\refint\day 7.dll
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\obj\Debug\net11.0\day 7.pdb
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\obj\Debug\net11.0\day 7.genruntimeconfig.cache
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\obj\Debug\net11.0\ref\day 7.dll
+C:\prop vivo\PROP--VIVO\Day 7\day 7\day 7\obj\Debug\net11.0\day 7.csproj.Up2Date
